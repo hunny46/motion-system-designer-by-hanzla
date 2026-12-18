@@ -1,4 +1,4 @@
-# Motion System Designer
+# Motion System Designer by Hanzla
 
 Build reusable motion tokens and animation roles across a branded video series.
 
